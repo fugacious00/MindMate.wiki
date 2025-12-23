@@ -64,4 +64,8 @@ This Wiki acts as a dynamic document that will evolve with the project. Its goal
 **Contribution & Feedback:**
 As an independent project, MindMate welcomes feedback and suggestions. Ideas for changes or enhancements can be shared through issues or discussions to assist in guiding future development.
 
+**Note:** MindMate is still being developed. The details shared here represent the project's current progress and may evolve over time.
+
+
+
 
