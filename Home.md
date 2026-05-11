@@ -1,4 +1,4 @@
- # PROJECT: MindMate
+ # MindMate
 ## *Global Digital Mental Health & Wellbeing Platform*
 
 ---
