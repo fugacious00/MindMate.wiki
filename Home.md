@@ -166,4 +166,6 @@ MindMate is not a therapy replacement. It is not a diagnostic tool. It is a glob
 ---
 
 
+### MIT License
+ Copyright (c) 2025 MindMate Contributors 
 
