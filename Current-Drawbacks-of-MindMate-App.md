@@ -45,5 +45,3 @@
 
 ### **MIT License**
 Copyright (c) 2025 MindMate Contributors
-### **DISCLAIMER**
-MindMate is an educational prototype and is NOT a medical device. It does not provide diagnosis, treatment, or crisis intervention. If you are in crisis, call your local emergency number or a qualified mental-health professional immediately. By using this software you accept full responsibility for any outcomes that may arise.
